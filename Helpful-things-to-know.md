@@ -9,6 +9,9 @@
 ## On Fieldsets
 - `include` is no longer supported
 
+## Users
+- stick with using `email` as the log-in credential
+
 ## With Addons 
 - To get addon path
   - v1: `Config::getAddOnsPath($addonName)`
