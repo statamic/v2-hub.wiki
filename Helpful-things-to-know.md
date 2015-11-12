@@ -7,7 +7,7 @@
 - For now, use `nav` to mimic `pages:listing`
 
 ## On Fieldsets
-- `include` is no longer supported
+- `include` is no longer supported. New method coming soon.
 
 ## Users
 - stick with using `email` as the log-in credential 
