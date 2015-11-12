@@ -8,37 +8,19 @@ Remember folks, [a wise man once said](http://docs.talonsbeard.com/guides/upgrad
 - The Dude abides... by the do & don't rule's of creating Issues
 - We :heart: you and thank you for your willingness, time, and effort to make v2 the best CMS on the planet.
 
-## Common Issues with Workarounds
-#### I can't log into the Control Panel####
-- Did you try going to `/cp` instead of `/admin`? 
-- Check your folder permission's: `site` `local` & `statamic` should likely be `774` or `777` if all else fails. [Read More](http://docs.talonsbeard.com/guides/getting-started#permissions)
+## To Issue or not to Issue
+**DO** report or create issues for any of the following:
+- Errors and Exceptions
+- Unexpected Behavior
+- Issues with Cache
+- Inconsistencies between v1 and v2 not already documented as intentional
+- Any unusually long load times
+- Anything named awkwardly, organized unintuitively, or any workflows that are unnatural
+- Suggest UX improvements and how they might be accomplished
 
-#### I can't log into the Control Panel ####
-- Did you try going to `/cp` instead of `/admin`?
-
-
-## Known Issues with Wereworkingons 
-- Creating fieldset from CP yields exception error
-- Uploading non-image files to assets gets exception error
-
-## Helpful things to know
-#### Generally 
-- Replace `striptags` with `strip_tags`
-- Replace `_site_root` with `site_root`
-- Regex replace `theme:partial src="([a-z]+)"` with `partial:\1`
-
-#### On Pages
-- For now, use `nav` to mimic `pages:listing`
-
-#### On Fieldsets
-- `include` is no longer supported
-
-#### With Addons 
-- To get addon path
-  - v1: `Config::getAddOnsPath($addonName)`
-  - v2: `addons_path($addonName)`
-- To get addon name from `meta.yaml`: `getAddonName()`
-- To get addon name from class name: `getAddonClassName()`
-- To fetch tag parameter
-  - v1: `$this->fetchParam('param_name', null, null, false, false)`
-  - v2: `$this->get('param_name');`
+**DON'T** report any of the following:
+- Visual inconsistencies between sections of the Control Panel
+- Missing/untranslatable strings in the Control Panel
+- Unfinished features not already documented as unfinished
+- Typos or bad grammar in the docs. We're still in draft mode.
+- Make any hard/concrete/extremely specific requests - we want to nail the GOALS and split hairs on the details.
