@@ -10,7 +10,9 @@
 - `include` is no longer supported
 
 ## Users
-- stick with using `email` as the log-in credential
+- stick with using `email` as the log-in credential 
+- Try adding the `password: "******"` field if you need to reset manually
+
 
 ## With Addons 
 - To get addon path
