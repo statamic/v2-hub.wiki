@@ -24,3 +24,8 @@ Remember folks, [a wise man once said](http://docs.talonsbeard.com/guides/upgrad
 - Unfinished features not already documented as unfinished
 - Typos or bad grammar in the docs. We're still in draft mode.
 - Make any hard/concrete/extremely specific requests - we want to nail the GOALS and split hairs on the details.
+
+## Dive In
+- [Common Issues with Workarounds](https://github.com/statamic/v2-beta/wiki/Common-Issues-with-Workarounds)
+- [Helpful Things To Know](https://github.com/statamic/v2-beta/wiki/Helpful-things-to-know)
+- [Known Issues with Wereworkingons](https://github.com/statamic/v2-beta/wiki/Known-Issues-with-Wereworkingons)
