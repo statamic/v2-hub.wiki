@@ -6,7 +6,7 @@ Remember folks, [a wise man once said](http://docs.talonsbeard.com/guides/upgrad
 
 - Please start by [RTFM](http://docs.talonsbeard.com/guides/upgrading-from-v1) you might find what you're looking for.
 - The Dude abides... by the do & don't rule's of creating Issues
-- We :heart: you and thank you for your willingness, time, and effort to make v2 the best CMS on the planet.
+- We :heart: you and thank you for your willingness, time, and effort to make v2 a slightly better than adequate CMS.
 
 ## To Issue or not to Issue
 **DO** report or create issues for any of the following:
