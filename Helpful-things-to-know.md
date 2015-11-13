@@ -1,5 +1,7 @@
 ## Generally 
 - Remove the prefixed `_` underscore from any system variables. E.g. `_site_root` with `site_root`.
+- Make sure to change `sample.htaccess` to `.htaccess`
+- And as always... check those permissions and user/group! 
 
 ## On Pages
 - For now, use `nav` to mimic `pages:listing`
