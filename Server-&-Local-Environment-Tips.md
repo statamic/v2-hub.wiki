@@ -3,7 +3,7 @@
 - When in doubt, try going to `yoursite.dev/check.php` and double check.
 
 # On Local
-Having an accurate local set up is key to developing sites that go live with ease. Nothing is more frustrating than months of work preparing to launch, and then having it go terribly wrong because of one or two small discrepancies in the set up.
+Having an accurate local set up is key to developing sites that go live with ease. Nothing is more frustrating than months of work preparing to launch, and then having it go terribly wrong because of one or two small discrepancies in the set up. Here's what we know about these common set ups:
 
 ### MAMP/MAMP PRO
 _no notes at this time_ 
@@ -19,7 +19,7 @@ for folks using XAMMP, WAMP etc
 <br>_no notes at this time_
 
 # On Server
-Ah - the lovely set of hardware that apparently makes our world go round... the server. Knowing what's going on under the hood can help ensure you get the best performance out of your Statamic site. 
+Ah - the lovely set of hardware that apparently makes our world go round... the server. Knowing what's going on under the hood can help ensure you get the best performance out of your Statamic site. Here's what we know:
 
 ### Microsoft IIS
 The V2 Public beta has not been thoroughly tested for use on Microsoft IIS. Please check back with us at a later date for more information, if you get stuck. 
