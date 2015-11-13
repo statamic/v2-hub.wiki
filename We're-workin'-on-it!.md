@@ -11,7 +11,7 @@ There are a few features we decided weren't worth holding the beta up for. So wh
 - Front-end member tags
 - Raven features
 - Automated search indexing
-- Ability to change password (not done yet lol)
+- Ability to change user password in the CP
 - Routable users
 - File drivers (AWS S3, Dropbox, etc)
 - More Asset fieldtype features
