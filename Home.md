@@ -12,21 +12,17 @@ Remember folks, [a wise man once said](http://docs.talonsbeard.com/guides/upgrad
 **DO** report or create issues for any of the following:
 - Errors and Exceptions
 - Unexpected Behavior
-- Issues with Cache
 - Inconsistencies between v1 and v2 not already documented as intentional
-- Any unusually long load times
+- Visual inconsistencies between sections of the Control Panel
+- Missing/untranslatable strings in the Control Panel
 - Anything named awkwardly, organized unintuitively, or any workflows that are unnatural
 - Suggest UX improvements and how they might be accomplished
 
 **DON'T** report any of the following:
-- Visual inconsistencies between sections of the Control Panel
-- Missing/untranslatable strings in the Control Panel
 - Unfinished features not already documented as unfinished
-- Typos or bad grammar in the docs. We're still in draft mode.
-- Make any hard/concrete/extremely specific requests - we want to nail the GOALS and split hairs on the details.
 
 ## Dive In
 - [Common Issues with Workarounds](https://github.com/statamic/v2-beta/wiki/Common-Issues-with-Workarounds)
 - [Helpful Things To Know](https://github.com/statamic/v2-beta/wiki/Helpful-things-to-know)
-- [Known Issues with Wereworkingons](https://github.com/statamic/v2-beta/wiki/Known-Issues-with-Wereworkingons)
+- [We're working on it!](https://github.com/statamic/v2-beta/wiki/We're-workin'-on-it!)
 - [Server & Local Setups](https://github.com/statamic/v2-beta/wiki/Server-&-Local-Environment-Tips)
