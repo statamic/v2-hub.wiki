@@ -18,3 +18,7 @@ There are a few features we decided weren't worth holding the beta up for. So wh
 - More login/auth methods (not just `email`)
 - More robust cache clearing
 - Even more performance tuning
+
+# A bit horribly broken
+
+- Doesn't run on IIS yet. I'm sure it will soonish.
