@@ -1,0 +1,28 @@
+## For all environments
+- make sure you have all the necessary requirements met. [See Here](http://docs.talonsbeard.com/guides/getting-started#requirements) for a list of them. 
+- When in doubt, try going to `yoursite.dev/check.php` and double check.
+
+# On Local
+Having an accurate local set up is key to developing sites that go live with ease. Nothing is more frustrating than months of work preparing to launch, and then having it go terribly wrong because of one or two small discrepancies in the set up.
+
+### MAMP/MAMP PRO
+_no notes at this time_ 
+
+### Vagrant
+_no notes at this time_
+
+### Homestead
+_no notes at this time_
+
+
+# On Server
+Ah - the lovely set of hardware that apparently makes our world go round... the server. No matter if you're a seasoned sudo master or more of a one-click, shared hosting type, knowing whats going on under the hood can help ensure you get the best performance out of your Statamic site. 
+
+### Microsoft IIS
+The V2 Public beta has not been thoroughly tested for use on Microsoft IIS. Please check back with us at a later date for more information, if you get stuck. 
+
+### Apache
+_no notes at this time_
+
+### Nginx
+_no notes at this time_
