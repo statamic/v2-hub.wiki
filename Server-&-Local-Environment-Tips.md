@@ -16,7 +16,7 @@ _no notes at this time_
 
 ### AMP
 for folks using XAMMP, WAMP etc
-_no notes at this time_
+<br>_no notes at this time_
 
 # On Server
 Ah - the lovely set of hardware that apparently makes our world go round... the server. Knowing what's going on under the hood can help ensure you get the best performance out of your Statamic site. 
