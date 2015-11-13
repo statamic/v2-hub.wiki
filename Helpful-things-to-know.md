@@ -1,13 +1,11 @@
 ## Generally 
-- Replace `striptags` with `strip_tags`
-- Replace `_site_root` with `site_root`
-- Regex replace `theme:partial src="([a-z]+)"` with `partial:\1`
+- Remove the prefixed `_` underscore from any system variables. E.g. `_site_root` with `site_root`.
 
 ## On Pages
 - For now, use `nav` to mimic `pages:listing`
 
 ## On Fieldsets
-- `include` is no longer supported. New method coming soon.
+- `include` not supported yet. Coming soon.
 
 ## Users
 - stick with using `email` as the log-in credential 
