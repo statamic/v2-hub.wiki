@@ -29,3 +29,4 @@ Remember folks, [a wise man once said](http://docs.talonsbeard.com/guides/upgrad
 - [Common Issues with Workarounds](https://github.com/statamic/v2-beta/wiki/Common-Issues-with-Workarounds)
 - [Helpful Things To Know](https://github.com/statamic/v2-beta/wiki/Helpful-things-to-know)
 - [Known Issues with Wereworkingons](https://github.com/statamic/v2-beta/wiki/Known-Issues-with-Wereworkingons)
+- [Server & Local Setups](https://github.com/statamic/v2-beta/wiki/Server-&-Local-Environment-Tips)
