@@ -25,7 +25,11 @@ Ah - the lovely set of hardware that apparently makes our world go round... the 
 The V2 Public beta has not been thoroughly tested for use on Microsoft IIS. Please check back with us at a later date for more information, if you get stuck. 
 
 ### Apache
-_no notes at this time_
-
+To enable static page caching, uncomment the following lines in your `.htaccess`
+```
+    # Check the static page cache
+    RewriteCond %{REQUEST_FILENAME}   !-f
+    RewriteRule ^(.*) static/$1/index.html
+```
 ### Nginx
 _no notes at this time_
