@@ -15,7 +15,7 @@ _no notes at this time_
 _no notes at this time_
 
 ### AMP
-for folks using XAMMP, WAMP etc
+for folks using XAMMP, WAMP etc  
 <br>_no notes at this time_
 
 # On Server
@@ -33,3 +33,20 @@ To enable static page caching, uncomment the following lines in your `.htaccess`
 ```
 ### Nginx
 _no notes at this time_
+
+# V2 has been tested on the following hosts/set up
+
+### Hosts
+- AWS
+- Digital Ocean
+- Azure (front end works, CP/back end, not yet)
+
+### Platform/OS
+- Apache/Ubuntu
+- Apache/OSX
+- Nginx/Ubuntu
+- Nginx/OSX
+
+### Server manager
+- Laravel Forge
+- Server Pilot
