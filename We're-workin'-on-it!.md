@@ -18,6 +18,8 @@ There are a few features we decided weren't worth holding the beta up for. So wh
 - More login/auth methods (not just `email`)
 - More robust cache clearing
 - Even more performance tuning
+- Running above webroot
+- Running in subfolder
 
 # A bit horribly broken
 
