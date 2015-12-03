@@ -21,4 +21,4 @@ There are a few features we decided weren't worth holding the beta up for. So wh
 
 # A bit horribly broken
 
-- Doesn't run on IIS yet. I'm sure it will soonish.
+- CP doesn't run on IIS yet. I'm sure it will soonish. Front end works fine.
