@@ -9,4 +9,5 @@
 
 ## I can't... XYZ... 
 - Did you try clearing out the `local/cache/stache` folder?
+- or run `php please cache:clear`
 
