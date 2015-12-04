@@ -20,6 +20,7 @@ There are a few features we decided weren't worth holding the beta up for. So wh
 - Even more performance tuning
 - Running above webroot
 - Running in subfolder
+- fieldset include
 
 # A bit horribly broken
 
