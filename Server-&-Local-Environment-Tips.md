@@ -40,6 +40,7 @@ _no notes at this time_
 - AWS
 - Digital Ocean
 - Azure (front end works, CP/back end, not yet)
+- Webfaction
 
 ### Platform/OS
 - Apache/Ubuntu
