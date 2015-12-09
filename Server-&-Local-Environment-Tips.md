@@ -6,7 +6,7 @@
 Having an accurate local set up is key to developing sites that go live with ease. Nothing is more frustrating than months of work preparing to launch, and then having it go terribly wrong because of one or two small discrepancies in the set up. Here's what we know about these common set ups:
 
 ### MAMP/MAMP PRO
-**On Windows:** If you get a cURL error 60 when visiting cp/system/updater, try using a newer php_curl.dll for your PHP version. You can download PHP for Windows from http://windows.php.net/download/.
+**On Windows:** If you get a cURL error 60 when visiting cp/system/updater, try using a newer php_curl.dll for your PHP version. You can find various versions of PHP for Windows here: http://windows.php.net/downloads/releases/archives/
 
 ### Vagrant
 _no notes at this time_
