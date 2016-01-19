@@ -9,3 +9,6 @@
 * [Useragent/Browser info detector](https://github.com/lesaff/statamic-useragent)
 * [Highlight.js Addon](https://github.com/mwesten/StatamicV2-Highlight-Addon)
 * [Mobile Detect Addon](https://github.com/haikulab/statamic2-mobile-detect)
+
+## Image Processing
+* [Compressor](https://github.com/Dirigible/Statamic-Compressor)
