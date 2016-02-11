@@ -41,7 +41,7 @@ _no notes at this time_
 - Digital Ocean
 - Azure (front end works, CP/back end, not yet)
 - Webfaction
-- OVH (PHP 5.6.15 and 7.0.0)
+- OVH (shared-hosting, Pro plan, both PHP 5.6.15 and 7.0.0 tested)
 
 ### Platform/OS
 - Apache/Ubuntu
