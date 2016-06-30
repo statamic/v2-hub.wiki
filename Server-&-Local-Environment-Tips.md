@@ -1,5 +1,5 @@
 ## For all environments
-- make sure you have all the necessary requirements met. [See Here](http://docs.talonsbeard.com/guides/getting-started#requirements) for a list of them. 
+- make sure you have all the necessary requirements met. [See Here](https://docs.statamic.com/guides/getting-started#requirements) for a list of them. 
 - When in doubt, try going to `yoursite.dev/check.php` and double check.
 
 # On Local
